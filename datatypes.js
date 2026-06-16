@@ -1,4 +1,4 @@
-// Butun veri tipleri JavaScript'te bir veri tipine sahiptir. Örneğin, sayılar, dizeler, booleanlar, null ve undefined gibi veri tipleri vardır. 
+
 
 let numOne = 3
 let numTwo = 3
@@ -50,21 +50,3 @@ console.log(fullName)
 
 let dizi = ["e", "m", "i", "r"]
 
-
-// Degerler
-let firstName = "Emir"
-let lastName = "Kıran"
-let country = "Türkiye"
-let city = "Adana"
-let age = "14"
-let isMarried = false
-let year = 2026
-
-// typeof operator kullanımı
-console.log(typeof firstName)
-console.log(typeof lastName)
-console.log(typeof country)
-console.log(typeof city)
-console.log(typeof age)
-console.log(typeof isMarried)
-console.log(typeof year)
