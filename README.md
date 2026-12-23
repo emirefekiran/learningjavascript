@@ -12,9 +12,9 @@ I want to show that I am actively learning, making mistakes, improving, and grow
 
 ## Content
 
-* JavaScript fundamentals
-* Small exercises and experiments
-* Simple practice code written while learning
+* JavaScript fundamentals.
+* Small exercises and experiments.
+* Simple practice code written while learning.
 
 ## Start Date
 
